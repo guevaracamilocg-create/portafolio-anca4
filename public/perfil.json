@@ -1,0 +1,123 @@
+{
+  "marca": "ANCA",
+  "disponibilidad": "DISPONIBLE",
+  "ciudad": "BOGOTÁ, COLOMBIA",
+  "nombre": "ANDRÉS CAMILO GUEVARA CASTRO",
+  "skills": ["HTML & CSS", "C++", "JAVASCRIPT"],
+  "mision": "Transformar la presencia digital y comercial de restaurantes en Latinoamérica mediante embudos de venta, contenido estratégico y desarrollo web de alto impacto.",
+  "vision": "Consolidar a ANCA como la firma referente en crecimiento gastronómico digital en la región, integrando ingeniería de software y marketing medible.",
+  "descripcion": "Impulso el crecimiento digital de restaurantes en Latinoamérica combinando estrategia comercial y desarrollo web.",
+  "linkedinUrl": "https://www.linkedin.com/in/camilo-guevara-b94469454",
+  "whatsappNumero": "573222469830",
+  "whatsappMensaje": "Hola Andrés, vi tu portafolio ANCA y quiero contactarte",
+  "imagenUrl": "/avatar.png",
+  "videoFondoUrl": "/fondo.mp4",
+  "botonProductosTexto": "VER MIS PRODUCTOS",
+  "metricas": [
+    {
+      "id": 1,
+      "prefijo": "+",
+      "valor": 45,
+      "decimales": 0,
+      "sufijo": "%",
+      "etiqueta": "Pedidos Delivery"
+    },
+    {
+      "id": 2,
+      "prefijo": "+",
+      "valor": 30,
+      "decimales": 0,
+      "sufijo": "",
+      "etiqueta": "Restaurantes"
+    },
+    {
+      "id": 3,
+      "prefijo": "",
+      "valor": 3.5,
+      "decimales": 1,
+      "sufijo": "x",
+      "etiqueta": "Retorno Pauta"
+    }
+  ],
+  "datosEnVivo": [
+    "+45% ticket promedio en restaurantes de México",
+    "Menús QR interactivos listos en 48 horas",
+    "Optimización activa en Uber Eats, Rappi y DiDi"
+  ],
+  "productos": [
+    {
+      "id": 1,
+      "nombre": "Pack Fotografía & Contenido de Carta",
+      "categoria": "CONTENIDO VISUAL",
+      "precio": "$249.900 COP",
+      "entregable": "15 FOTOS HD + 5 DISEÑOS",
+      "icono": "camara",
+      "detalle": "Edición profesional de 15 fotografías de platos estrella y bebidas, más 5 piezas gráficas listas para publicar en Instagram y Facebook."
+    },
+    {
+      "id": 2,
+      "nombre": "Registro y Optimización en Apps de Delivery",
+      "categoria": "DELIVERY & VENTAS",
+      "precio": "$199.900 COP",
+      "entregable": "UBER EATS • RAPPI • DIDI",
+      "icono": "delivery",
+      "detalle": "Creación de cuenta comercial, carga completa del menú, ajuste de márgenes, descripciones persuasivas y fotos optimizadas para vender más."
+    },
+    {
+      "id": 3,
+      "nombre": "Menú Digital Interactivo + Código QR",
+      "categoria": "DESARROLLO WEB",
+      "precio": "$179.900 COP",
+      "entregable": "WEB MÓVIL + QR MESA",
+      "icono": "menu",
+      "detalle": "Carta digital rápida para celular con botones directos a pedidos por WhatsApp y archivo listo para imprimir los habladores de mesa."
+    },
+    {
+      "id": 4,
+      "nombre": "Pack 4 Reels Virales para Restaurante",
+      "categoria": "VIDEO MARKETING",
+      "precio": "$289.900 COP",
+      "entregable": "4 VIDEOS EDITADOS",
+      "icono": "video",
+      "detalle": "Edición dinámica de 4 videos verticales (15 a 30 seg) con subtítulos, música en tendencia y guion comercial para TikTok e Instagram Reels."
+    },
+    {
+      "id": 5,
+      "nombre": "Posicionamiento en Google Maps & Reseñas",
+      "categoria": "TRÁFICO LOCAL",
+      "precio": "$149.900 COP",
+      "entregable": "PERFIL + QR RESEÑAS",
+      "icono": "mapa",
+      "detalle": "Configuración y verificación de Google Business Profile, horarios, ubicación exacta, galería de fotos y QR para captar reseñas 5 estrellas."
+    },
+    {
+      "id": 6,
+      "nombre": "Kit de Identidad & Plantillas Editables",
+      "categoria": "BRANDING EXPRESS",
+      "precio": "$219.900 COP",
+      "entregable": "LOGO + 10 PLANTILLAS",
+      "icono": "marca",
+      "detalle": "Ajuste visual de marca, paleta de colores, portadas para redes sociales y 10 plantillas editables en Canva para promociones diarias."
+    }
+  ],
+  "servicios": [
+    {
+      "id": 1,
+      "titulo": "Marketing y Ventas para Restaurantes",
+      "tag": "MÉXICO & LATAM",
+      "detalle": "Estrategias comerciales, atracción de comensales y posicionamiento digital enfocado en aumentar el ticket promedio."
+    },
+    {
+      "id": 2,
+      "titulo": "Menús Digitales y Landing Pages",
+      "tag": "DESARROLLO WEB",
+      "detalle": "Páginas web rápidas y adaptables a celular con botones directos a WhatsApp y reservas para negocios."
+    },
+    {
+      "id": 3,
+      "titulo": "Asesoría Comercial y Marca Personal",
+      "tag": "CONSULTORÍA",
+      "detalle": "Acompañamiento en cierre de ventas, embudos de contacto y presencia profesional en redes."
+    }
+  ]
+}
